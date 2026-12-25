@@ -91,7 +91,7 @@ type Day struct {
 type AlertView struct {
 	Event string
 
-	// Class is "critical", "warning" or "info", for the colour.
+	// Class is "critical", "warning" or "info", for the color.
 	Class string
 
 	// When says in words when it is: "until Mon 3:00 PM", "Mon 6:00 AM to Tue 12:00 PM".

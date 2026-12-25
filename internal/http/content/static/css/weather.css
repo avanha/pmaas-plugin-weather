@@ -1,4 +1,4 @@
-/* A place's weather: the days of the forecast side by side in a card as wide as the others. Spacing is by margins and colours have commas,
+/* A place's weather: the days of the forecast side by side in a card as wide as the others. Spacing is by margins and colors have commas,
    for the old Safari of an iPad (see the plugin's README). */
 .entity-weather {
     display: flex;

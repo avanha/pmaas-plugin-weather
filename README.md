@@ -72,4 +72,4 @@ A failed request is tried again after 30 seconds, then 1 minute, 2, 4, and so on
 ## Old browsers
 
 The page is used on an iPad that stopped at iOS 9 (Safari 9), so it has no script, spaces its items with margins and not `gap`, and writes
-colours with commas. A test in `internal/http` (`oldbrowsers_test.go`) looks for what that browser does not have.
+colors with commas. A test in `internal/http` (`oldbrowsers_test.go`) looks for what that browser does not have.

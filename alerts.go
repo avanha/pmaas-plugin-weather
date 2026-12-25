@@ -62,7 +62,7 @@ func DefaultAlertSeverity(a data.Alert) (alert.Severity, bool) {
 	}
 }
 
-// severityClass is the colour class of a card's line for an alert.
+// severityClass is the color class of a card's line for an alert.
 func severityClass(severity alert.Severity) string {
 	switch severity {
 	case alert.SeverityCritical:
